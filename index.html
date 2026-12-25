@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>279 Customer Support Bot - AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Support headset logo"><rect x="4" y="4" width="56" height="56" rx="14" fill="#0f5132"/><path d="M18 38v-6a14 14 0 0 1 28 0v6" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><rect x="13" y="34" width="10" height="16" rx="4" fill="#f4c542"/><rect x="41" y="34" width="10" height="16" rx="4" fill="#f4c542"/><path d="M46 50c0 5-6 7-13 7" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="30" cy="57" r="3" fill="#f4c542"/></svg>
+    <div>
+      <p class="kicker">Project 279 / 280 - AI Level</p>
+      <h1>Customer Support Bot</h1>
+      <p class="sub">Sample shop help desk - rule-based demo, not a cloud LLM, not deep learning. No real orders or payments.</p>
+    </div>
+  </div>
+  <div class="badge">RULE-BASED DEMO</div>
+</header>
+
+<main class="layout">
+  <section class="shop card">
+    <h2>Sample Shop</h2>
+    <p class="muted">Tadipatri General Store (fictional sample). Prices in INR for demo only.</p>
+    <ul class="products" id="productList"></ul>
+    <div class="facts">
+      <div><span>Timings</span><strong>9 AM - 9 PM, all days</strong></div>
+      <div><span>Delivery</span><strong>Free above Rs. 499, else Rs. 40</strong></div>
+      <div><span>Payment</span><strong>UPI, card, cash on delivery</strong></div>
+      <div><span>Returns</span><strong>7 days, unused items</strong></div>
+    </div>
+    <h3>Try asking</h3>
+    <ul class="try">
+      <li>Where is my order?</li>
+      <li>What are delivery charges?</li>
+      <li>Can I return this item?</li>
+      <li>Do you accept UPI?</li>
+      <li>What time do you open?</li>
+    </ul>
+  </section>
+
+  <section class="chat card">
+    <div class="chat-head">
+      <div><h2>Support Chat</h2><p id="statusLine" class="muted">Bot online - instant rule-based replies</p></div>
+      <button id="clearBtn" type="button" class="ghost">Clear history</button>
+    </div>
+    <div id="messages" class="messages" aria-live="polite"></div>
+    <div class="quick" id="quickReplies"></div>
+    <form id="chatForm" class="composer">
+      <label class="sr" for="chatInput">Your message</label>
+      <input id="chatInput" type="text" maxlength="300" placeholder="Type your question, for example: delivery charges?" autocomplete="off">
+      <button type="submit" class="primary">Send</button>
+    </form>
+    <p id="formError" class="error" role="alert"></p>
+  </section>
+
+  <aside class="side card">
+    <h2>Human Escalation</h2>
+    <p class="muted">If the bot cannot help, raise a sample ticket. Nothing is sent anywhere - it is saved only in this browser.</p>
+    <form id="ticketForm">
+      <label>Your name<input id="tName" type="text" maxlength="60" placeholder="Full name"></label>
+      <label>Phone (10 digits)<input id="tPhone" type="tel" maxlength="10" placeholder="9876543210"></label>
+      <label>Issue<textarea id="tIssue" rows="4" maxlength="400" placeholder="Describe the problem"></textarea></label>
+      <button type="submit" class="primary wide">Create sample ticket</button>
+      <p id="ticketError" class="error" role="alert"></p>
+      <p id="ticketOk" class="ok"></p>
+    </form>
+    <h3>Saved tickets</h3>
+    <ul id="ticketList" class="tickets"></ul>
+    <h3>Session stats</h3>
+    <div class="stats">
+      <div><span id="statAsked">0</span><small>questions</small></div>
+      <div><span id="statMatched">0</span><small>matched</small></div>
+      <div><span id="statFallback">0</span><small>fallback</small></div>
+    </div>
+  </aside>
+</main>
+
+<footer>Built by MITHAIGHAR TOUFIQ - Project 279 Customer Support Bot - Offline rule-based demo, no real shop, orders, or payments.</footer>
+<script src="script.js"></script>
+</body>
+</html>
